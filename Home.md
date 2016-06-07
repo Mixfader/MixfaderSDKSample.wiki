@@ -27,21 +27,17 @@ MixFader Companion | Edjing 5 | Edjing Pro | Edjing Scratch | Yours ? | Yours ? 
 
 If you want to appear in the table, simply send us a request by email with your Play Store link, we handle the rest ;)
 
-# Discuss
-
-Contact us at <sdk@themixfader.com> if you want to get involved, have questions or want to chat.
-
 # Usage
-## Android
+### Android
 The MixFader SDK may be found on jcenter repository. Add it to your project by adding the following dependency:
 ```groovy
     compile 'com.djit.mixfader:mixfader:2.0.0'
 ```
 
-## iOS
-BOIUYBEOUYVBYUOEVYUEUBEOGVCIYBUIMXSBCYIVZLUTYCTEUYLVBL
+### iOS
+The Mixfader SDK is available on cocoaPods. Just add the following to your podfile :
 ```python
-    pod 'pls.fill.this.pod.spec.bitch:0.0.1'
+    pod 'MixfaderSDK'
 ```
 
 # Wiki
@@ -50,6 +46,10 @@ BOIUYBEOUYVBYUOEVYUEUBEOGVCIYBUIMXSBCYIVZLUTYCTEUYLVBL
 ## 2. [Getting started : scan for MixFader](http://gitlab.djit.fr/android-apps/mixfader-sdk-sample/blob/master/SCAN.md)
 
 ## 3. [Let's play with MixFader](http://gitlab.djit.fr/android-apps/mixfader-sdk-sample/blob/master/DIALOG.md)
+
+# Discuss
+
+Contact us at <sdk@themixfader.com> if you want to get involved, have questions or want to chat.
 
 # License
 Copyright 2016 Djit SAS
