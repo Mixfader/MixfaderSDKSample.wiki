@@ -21,7 +21,8 @@ This formatted value will be one of the following values:
 - `RSSI_NORMAL`
 - `RSSI_HIGH`
 - `RSSI_VERY_HIGH`
-<br>This can be useful for an UI indicator.
+<br\>This can be useful for an UI indicator.
+
 ###Android
 ```java
     final int rssiLevel = mixFaderInterface.getRssiLevel();
