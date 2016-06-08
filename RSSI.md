@@ -4,16 +4,17 @@
 You can use the following material to deal with RSSI (Received Signal Strength Indication).<br>
 This gives you how far is MixFader from your device.
 
-## Retrieve the current rssi value
+## Retrieve the current rss value
+###Android
 ```java
     final int rssi = mixFaderInterface.getRssi();
 ```
-
-## Retrieve a formatted rssi value as RssiLevel
-```java
-    final int rssiLevel = mixFaderInterface.getRssiLevel();
+###iOS
+```objc
+   NSNumber *rssi = mixFaderInterface.rssi;
 ```
-
+<br\>
+## Retrieve a formatted rssi value as RssiLevel
 This formatted value will be one of the following values:
 - `RSSI_VERY_LOW`
 - `RSSI_LOW`
@@ -21,17 +22,36 @@ This formatted value will be one of the following values:
 - `RSSI_HIGH`
 - `RSSI_VERY_HIGH`
 <br>This can be useful for an UI indicator.
-
-## Listen for rssi events
+###Android
 ```java
-    mixFaderInterface.registerRssiListener(mixfaderRssiListener);
+    final int rssiLevel = mixFaderInterface.getRssiLevel();
 ```
+###iOS
+```objc
+    MXFRSSILevelType rssiLevel = mixFaderInterface.rssiLevel;
+```
+<br\>
+## Listen for rssi events
 
+The rssi module conform to the Listener/Observer architecture of the SDK. You can register / unregister for the rssi event with the following : 
+###Android
 ```java
+    // register
+    mixFaderInterface.registerRssiListener(mixfaderRssiListener);
+    // unregister
     mixFaderInterface.unregisterRssiListener(mixfaderRssiListener);
 ```
+###iOS
+```objc
+    // register
+    [mixFaderInterface addRSSIObserver:aMixfaderRssiListener];
+    // unregister
+    [mixFaderInterface removeRSSIObserver:aMixfaderRssiListener];
+```
+
 
 Implementation :
+###Android
 ```java
 private MixFaderRssiListener mixfaderRssiListener = new MixFaderRssiListener() {
     @Override
@@ -39,4 +59,12 @@ private MixFaderRssiListener mixfaderRssiListener = new MixFaderRssiListener() {
         // Called when the device updated the rssi value of the connection
     }
 };
+```
+###iOS
+```objc
+@protocol MXFRSSIObserver <NSObject>
+@optional
+- (void)mixfader:(nonnull MXFMixfaderInterface *)mixfader didUpdateRssi:(nonnull NSNumber*)rssi;
+
+@end
 ```
