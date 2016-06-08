@@ -7,6 +7,7 @@ You can use the following material to retrieve some statistics from MixFader:
 * Button push count
 * Connection count
 <br\>
+
 ## Request a statistics update
 The statistics module of the SDK allow you to request an update of the statistics values. The call to the `readStatistics` function will trigger the `onMixFaderStatsChanged` callback.
 
