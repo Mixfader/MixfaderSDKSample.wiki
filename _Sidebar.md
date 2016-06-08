@@ -2,6 +2,10 @@
 ## [Home](https://github.com/Mixfader/MixfaderSDKSample/wiki)
 ## [Introduction](https//github.com/Mixfader/MixfaderSDKSample/Introduction)
 ## [Scanner](https://github.com/Mixfader/MixfaderSDKSample/wiki/Scanner)
+
+* [iOS (MXFSession)](https://github.com/Mixfader/MixfaderSDKSample/wiki/Scanner_ios)
+* [Android (MXFSession)](https://github.com/Mixfader/MixfaderSDKSample/wiki/Scanner_android)
+
 ## [Mixfader Interface](https://github.com/Mixfader/MixfaderSDKSample/wiki/Mixfader Interface)
 
 * [Battery](https://github.com/Mixfader/MixfaderSDKSample/wiki/Battery)
