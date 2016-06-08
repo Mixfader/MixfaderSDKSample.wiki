@@ -1,9 +1,9 @@
-# MixFader SDK Wiki Home Page
+# Mixfader SDK Wiki Home Page
 <br/>
 <br/>
 
-## Applications using the MixFader SDK
-MixFader Companion![MixFader Companion][mxfc] | Edjing 5![Edjing 5][edj5] | Edjing Pro![Edjing Pro][edjp] | Edjing Scratch![Edjing Scratch][edjs] | Yours ? | Yours ? | Yours ? | Yours ?
+## Applications using the Mixfader SDK
+Mixfader Companion![MixFader Companion][mxfc] | Edjing 5![Edjing 5][edj5] | Edjing Pro![Edjing Pro][edjp] | Edjing Scratch![Edjing Scratch][edjs] | Yours ? | Yours ? | Yours ? | Yours ?
 :----: | :-------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------:
 [Check on Play Store][store_mxfc] | [Check on Play Store][store_5] | [Check on Play Store][store_p] | [Check on Play Store][store_s]
 [Check on app Store][store_mxfc_app] | [Check on app Store][store_5_app] | [Check on app Store][store_p_app] | [Check on app Store][store_s_app] | 
@@ -36,6 +36,6 @@ The SDK use turn around two main components, the Scanner and the Mixfader Interf
 ## Wiki
 ### 1. [Prerequisites](http://gitlab.djit.fr/android-apps/mixfader-sdk-sample/blob/master/PREREQUISITES.md) 
 
-### 2. [Getting started : scan for MixFader](http://gitlab.djit.fr/android-apps/mixfader-sdk-sample/blob/master/SCAN.md)
+### 2. [Getting started : scan for Mixfader](http://gitlab.djit.fr/android-apps/mixfader-sdk-sample/blob/master/SCAN.md)
 
-### 3. [Let's play with MixFader](http://gitlab.djit.fr/android-apps/mixfader-sdk-sample/blob/master/DIALOG.md)
+### 3. [Let's play with Mixfader](http://gitlab.djit.fr/android-apps/mixfader-sdk-sample/blob/master/DIALOG.md)
