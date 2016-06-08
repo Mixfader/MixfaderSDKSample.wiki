@@ -25,7 +25,6 @@ Mixfader Companion![MixFader Companion][mxfc] | Edjing 5![Edjing 5][edj5] | Edji
 If you want to appear in the table, simply send us a request by email with your Play Store link, we handle the rest ;)
 
 <br/>
-<br/>
 
 ## Usage
 The SDK use turn around two main components, the Scanner and the Mixfader Interfaces. 
