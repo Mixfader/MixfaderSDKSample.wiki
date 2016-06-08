@@ -4,6 +4,7 @@
 You can use the following material to manage the name of MixFader
 
 ## Rename MixFader
+
 ###Android
 ```java
     mixFaderInterface.rename("My MixFader");
