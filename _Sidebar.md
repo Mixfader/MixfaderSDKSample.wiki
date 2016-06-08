@@ -1,4 +1,4 @@
-<img src="http://www.la-fabrique.fr/app/webroot/uploads/tiny/Chantiers/Picto_synthese.JPG" width="90">
+<img src="https://github.com/Mixfader/MixfaderSDKSample/blob/master/logo_mixfader.png" width="340">
 ## [Home](https://github.com/Mixfader/MixfaderSDKSample/wiki)
 ## [Introduction](https//github.com/Mixfader/MixfaderSDKSample/Introduction)
 ## [Scanner](https://github.com/Mixfader/MixfaderSDKSample/wiki/Scanner)
