@@ -45,9 +45,9 @@ The rssi module conform to the Listener/Observer architecture of the SDK. You ca
 ###iOS
 ```objc
     // register
-    [mixFaderInterface addRSSIObserver:aMixfaderRssiListener];
+    [mixFaderInterface addRSSIObserver:aMixfaderRssiObserver];
     // unregister
-    [mixFaderInterface removeRSSIObserver:aMixfaderRssiListener];
+    [mixFaderInterface removeRSSIObserver:aMixfaderRssiObserver];
 ```
 
 
