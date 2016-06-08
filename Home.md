@@ -4,7 +4,7 @@
 
 ## Applications using the Mixfader SDK
 Mixfader Companion![MixFader Companion][mxfc] | Edjing 5![Edjing 5][edj5] | Edjing Pro![Edjing Pro][edjp] | Edjing Scratch![Edjing Scratch][edjs] | Yours ? | Yours ? | Yours ? | Yours ?
-:----: | :-------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------:
+:-------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------:
 [Check on Play Store][store_mxfc] | [Check on Play Store][store_5] | [Check on Play Store][store_p] | [Check on Play Store][store_s]
 [Check on app Store][store_mxfc_app] | [Check on app Store][store_5_app] | [Check on app Store][store_p_app] | [Check on app Store][store_s_app] | 
 
