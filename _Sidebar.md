@@ -3,7 +3,7 @@
 ## Scanner
 
 * [iOS (MXFSession)](https://github.com/Mixfader/MixfaderSDKSample/wiki/Scanner_ios)
-* [Android (MXFSession)](https://github.com/Mixfader/MixfaderSDKSample/wiki/Scanner_android)
+* [Android](https://github.com/Mixfader/MixfaderSDKSample/wiki/Scanner_android)
 
 ## [Mixfader Interface](https://github.com/Mixfader/MixfaderSDKSample/wiki/Mixfader Interface)
 
