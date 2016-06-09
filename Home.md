@@ -1,6 +1,5 @@
 # Mixfader SDK Wiki Home Page
 <br/>
-<br/>
 
 ## Applications using the Mixfader SDK
 Mixfader Companion![MixFader Companion][mxfc] | Edjing 5![Edjing 5][edj5] | Edjing Pro![Edjing Pro][edjp] | Edjing Scratch![Edjing Scratch][edjs] | Yours ?
@@ -26,15 +25,16 @@ If you want to appear in the table, simply send us a request by email with your 
 
 <br/>
 
-## Usage
-The SDK use turn around two main components, the Scanner and the Mixfader Interfaces. 
-* **The scanner** allow you to easily retrieve available Mixfader. 
-* **The Mixfader interfaces** are the software representation of the found Mixfader. 
+# SDK Usage
+### Android
+The MixFader SDK may be found on jcenter repository. Add it to your project by adding the following dependency:
+```groovy
+    compile 'com.djit.mixfader:mixfader:2.0.0'
+```
 
+### iOS
+The Mixfader SDK is available on cocoaPods. Just add the following to your podfile :
+```python
+    pod 'MixfaderSDK'
+```
 <br/>
-## Wiki
-### 1. [Prerequisites](http://gitlab.djit.fr/android-apps/mixfader-sdk-sample/blob/master/PREREQUISITES.md) 
-
-### 2. [Getting started : scan for Mixfader](http://gitlab.djit.fr/android-apps/mixfader-sdk-sample/blob/master/SCAN.md)
-
-### 3. [Let's play with Mixfader](http://gitlab.djit.fr/android-apps/mixfader-sdk-sample/blob/master/DIALOG.md)
