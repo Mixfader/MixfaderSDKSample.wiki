@@ -1,7 +1,6 @@
 <img src="https://github.com/Mixfader/MixfaderSDKSample/blob/master/logo_mixfader.png" width="340">
 ## [Home](https://github.com/Mixfader/MixfaderSDKSample/wiki)
-## [Introduction](https//github.com/Mixfader/MixfaderSDKSample/Introduction)
-## [Scanner](https://github.com/Mixfader/MixfaderSDKSample/wiki/Scanner)
+## Scanner
 
 * [iOS (MXFSession)](https://github.com/Mixfader/MixfaderSDKSample/wiki/Scanner_ios)
 * [Android (MXFSession)](https://github.com/Mixfader/MixfaderSDKSample/wiki/Scanner_android)
@@ -19,6 +18,3 @@
 * [Name](https://github.com/Mixfader/MixfaderSDKSample/wiki/Name)
 * [RSSI](https://github.com/Mixfader/MixfaderSDKSample/wiki/RSSI)
 * [Statistics](https://github.com/Mixfader/MixfaderSDKSample/wiki/Statistics)
-
-
-## [Others](https://github.com/Mixfader/MixfaderSDKSample/wiki/<ThirdPageName>)
