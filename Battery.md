@@ -1,60 +1,47 @@
 # Battery
 
-## The feature
-You can use the following material to retrieve some statistics from MixFader.
+You can use the following material to interact with the battery of MixFader.  
+Several actions are available:
 
-## Request a battery level update
-###Android
+### Retrieve the current battery level value (in percentage)
+* **Android**
+
+```java
+   final int batteryLevel = mixFaderInterface.getBatteryLevel();
+```
+* **iOS**
+```objc
+   int batteryLevel = mixFaderInterface.batteryValue;
+```
+
+### Request a battery level update
+* **Android**
 ```java
     mixFaderInterface.readBatteryLevel();
 ```
-###iOS
+* **iOS**
 ```objc
    [mixFaderInterface readBatteryLevelWithCompletion:^(NSInteger battery, BOOL charging, NSError * _Nullable error) {
 		
    }];
 ```
 
-## Retrieve the current battery level value (in percentage)
-###Android
-```java
-    final int batteryLevel = mixFaderInterface.getBatteryLevel();
-```
-###iOS
-```objc
-   int batteryLevel = mixFaderInterface.batteryValue;
-```
-
 ## Retrieve the current battery charging state
-###Android
+* **Android**
 ```java
     final boolean charging = mixFaderInterface.isCharging();
 ```
-###iOS
+* **iOS**
 ```objc
    BOOL charging = mixFaderInterface.charging;
 ```
 
 ## Listen for battery events
-The battery module conform to the Listener/Observer architecture of the SDK. You can register / unregister for the battery event with the following :
+You can register / unregister for the battery event:
 
-###Android
-```java
-    //register
-    mixFaderInterface.registerBatteryListener(mixfaderBatteryListener);
-    //unregister
-    mixFaderInterface.unregisterBatteryListener(mixfaderBatteryListener);
-```
-###Android
-```java
-    //register
-    [mixFaderInterface addBatteryObserver:mixfaderBatteryListener];
-    //unregister
-    [mixFaderInterface removeBatteryObserver:mixfaderBatteryListener];
-```
+#### Android  
+Implement `MixFaderBatteryListener` :
 
-Implementation :
-###Android
 ```java
 private MixFaderBatteryListener mixfaderBatteryListener = new MixFaderBatteryListener() {
     @Override
@@ -68,7 +55,16 @@ private MixFaderBatteryListener mixfaderBatteryListener = new MixFaderBatteryLis
     }
 };
 ```
-###iOS
+And don't forget to register/unregister it !
+```java
+    // register
+    mixFaderInterface.registerBatteryListener(mixfaderBatteryListener);
+    // unregister
+    mixFaderInterface.unregisterBatteryListener(mixfaderBatteryListener);
+```
+***
+#### iOS
+Implement `MXFBatteryObserver ` :
 ```objc
 @protocol MXFBatteryObserver <NSObject>
    @optional
@@ -76,4 +72,11 @@ private MixFaderBatteryListener mixfaderBatteryListener = new MixFaderBatteryLis
 
    - (void)mixfader:(nonnull MXFMixfaderInterface *)mixfader didUpdateBatteryLevel:(NSInteger)battery;
 @end
+```
+And don't forget to register it !
+```objc
+    // register
+    [mixFaderInterface addBatteryObserver:mixfaderBatteryListener];
+    // unregister
+    [mixFaderInterface removeBatteryObserver:mixfaderBatteryListener];
 ```
