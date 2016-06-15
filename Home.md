@@ -2,10 +2,10 @@
 <br/>
 
 ## Applications using the Mixfader SDK
-Mixfader Companion![MixFader Companion][mxfc] | Edjing 5![Edjing 5][edj5] | Edjing Pro![Edjing Pro][edjp] | Edjing Scratch![Edjing Scratch][edjs] | Yours ?
-:-------: | :--------: | :--------: | :--------: | :--------: 
-[Check on Play Store][store_mxfc] | [Check on Play Store][store_5] | [Check on Play Store][store_p] | [Check on Play Store][store_s]
-[Check on app Store][store_mxfc_app] | [Check on app Store][store_5_app] | [Check on app Store][store_p_app] | [Check on app Store][store_s_app] | 
+Mixfader Companion![MixFader Companion][mxfc] | Edjing 5![Edjing 5][edj5] | Edjing Pro![Edjing Pro][edjp] | Edjing Scratch![Edjing Scratch][edjs] | Pong Fader | Yours ?
+:-------: | :--------: | :--------: | :--------: | :--------: | :--------:
+<a href='https://play.google.com/store/apps/details?id=com.djit.apps.mixfader'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' width="170"/></a> | <a href='https://play.google.com/store/apps/details?id=com.edjing.edjingdjturntable'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' width="170"/></a> | <a href='https://play.google.com/store/apps/details?id=com.djit.apps.edjing.expert'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' width="170"/></a> | <a href='https://play.google.com/store/apps/details?id=com.djit.apps.edjing.scratch'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' width="170"/></a>
+<a href='https://itunes.apple.com/app/id1055312746'><img alt='Get it on Google Play' src='https://linkmaker.itunes.apple.com/images/badges/en-us/badge_appstore-lrg.svg' width="150"/></a> | <a href='https://itunes.apple.com/app/id493226494'><img alt='Get it on Google Play' src='https://linkmaker.itunes.apple.com/images/badges/en-us/badge_appstore-lrg.svg' width="150"/></a> | <a href='https://itunes.apple.com/app/id977091580'><img alt='Get it on Google Play' src='https://linkmaker.itunes.apple.com/images/badges/en-us/badge_appstore-lrg.svg' width="150"/></a> | <a href='https://itunes.apple.com/app/id1053941771'><img alt='Get it on Google Play' src='https://linkmaker.itunes.apple.com/images/badges/en-us/badge_appstore-lrg.svg' width="150"/></a> | 
 
 [store_mxfc_app]: https://itunes.apple.com/app/id1055312746
 [store_5_app]: https://itunes.apple.com/app/id493226494
@@ -21,7 +21,7 @@ Mixfader Companion![MixFader Companion][mxfc] | Edjing 5![Edjing 5][edj5] | Edji
 [edjp]: https://lh3.googleusercontent.com/qORJxwkWh3Byw4HnRM-fHaRq3XF_s4OlWwUOhPd5AF_g98gtPOfdXi3H2b3xfSKp8Q=w100
 [edjs]: https://lh3.googleusercontent.com/TQgIfJVMtEpkkio1ep-YrinSkEsMim1Au7AbtL3N7zRKzq9yvgG6P1OGqTlfyMDB9n-c=w100
 
-If you want to appear in the table, simply send us a request by email with your Play Store link, we handle the rest ;)
+If you want to appear in the table, simply send us a request by email with your app link, we handle the rest ;)
 
 <br/>
 
