@@ -10,7 +10,7 @@ edjing 5<p>![Edjing 5][edj5]</p> | edjing Pro<p>![Edjing Pro][edjp]</p> | edjing
 Mixfader Companion<p>![MixFader Companion][mxfc]</p> | Pong Fader | Yours ?
 :-------: | :--------: | :--------:
 <a href='https://play.google.com/store/apps/details?id=com.djit.apps.mixfader'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' width="200"/></a> | <a href='https://play.google.com/store/apps/details?id=com.djit.apps.mixfader'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' width="200"/></a> |  | 
-<a href='https://itunes.apple.com/app/id1055312746'><img alt='Get it on Google Play' src='https://linkmaker.itunes.apple.com/images/badges/en-us/badge_appstore-lrg.svg' width="190"/></a> | > | | | 
+<a href='https://itunes.apple.com/app/id1055312746'><img alt='Get it on Google Play' src='https://linkmaker.itunes.apple.com/images/badges/en-us/badge_appstore-lrg.svg' width="190"/></a> | | | | 
 
 [store_mxfc_app]: https://itunes.apple.com/app/id1055312746
 [store_5_app]: https://itunes.apple.com/app/id493226494
