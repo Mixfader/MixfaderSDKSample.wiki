@@ -29,7 +29,7 @@ If you want to appear in the table, simply send us a request by email with your 
 ### Android
 The MixFader SDK may be found on jcenter repository. Add it to your project by adding the following dependency:
 ```groovy
-    compile 'com.djit.mixfader:mixfader:2.0.0'
+    compile 'com.djit.mixfader:mixfader:2.1.0'
 ```
 
 ### iOS
