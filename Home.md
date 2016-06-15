@@ -1,7 +1,8 @@
 # Mixfader SDK Wiki Home Page
-<br/>
+
 
 ## Applications using the Mixfader SDK
+
 edjing 5<p>![Edjing 5][edj5]</p> | edjing Pro<p>![Edjing Pro][edjp]</p> | edjing Scratch<p>![Edjing Scratch][edjs]</p>
 :--------: | :--------: | :--------:
 <a href='https://play.google.com/store/apps/details?id=com.edjing.edjingdjturntable'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' width="150"/></a> | <a href='https://play.google.com/store/apps/details?id=com.djit.apps.edjing.expert'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' width="150"/></a> | <a href='https://play.google.com/store/apps/details?id=com.djit.apps.edjing.scratch'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' width="150"/></a>
