@@ -35,7 +35,7 @@ Several actions are available:
 ```objc
    BOOL charging = mixFaderInterface.charging;
 ```
-
+***
 ## Listen for battery events
 You can register / unregister for the battery event:
 
@@ -62,7 +62,7 @@ And don't forget to register/unregister it !
     // unregister
     mixFaderInterface.unregisterBatteryListener(mixfaderBatteryListener);
 ```
-***
+
 #### iOS
 Implement `MXFBatteryObserver ` :
 ```objc
