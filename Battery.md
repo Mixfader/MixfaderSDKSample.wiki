@@ -26,7 +26,7 @@ Several actions are available:
    }];
 ```
 
-## Retrieve the current battery charging state
+### Retrieve the current battery charging state
 * **Android**
 ```java
     final boolean charging = mixFaderInterface.isCharging();
