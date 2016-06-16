@@ -37,7 +37,7 @@ Several actions are available:
 ```
 ***
 ## Listen for battery events
-You can register / unregister for the battery event:
+You can register / unregister for several battery events.
 
 #### Android  
 Implement `MixFaderBatteryListener` :
