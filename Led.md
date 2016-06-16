@@ -1,6 +1,6 @@
 # Led
 
-You can use the following material to manage the led of MixFader
+You can use the following material to make your MixFader led blink.
 
 ### Make the led blink
 * **Android**
