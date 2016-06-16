@@ -15,7 +15,7 @@ Long press on button will disconnect you from the Mixfader, or turn it off.
 ```
 ***
 ## Listen for button events
-You can register / unregister for the battery event:
+You can register / unregister for the button event:
 
 #### Android
 Implement `MixFaderButtonListener ` :
