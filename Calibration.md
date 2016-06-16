@@ -60,7 +60,19 @@ You can use the following material to manage the calibration of MixFader.
 ```
 ***
 ### Listen for calibration events
-You can register / unregister for the several calibration events.
+You can register / unregister for the calibration event.
+The SDK provide you with an useful state parameter to understand the calibration process. 7 states are available:
+* `CALIBRATION_IDLE`
+* `CALIBRATION_START`
+* `CALIBRATION_LEFT_DONE`
+* `CALIBRATION_RIGHT_DONE`
+* `CALIBRATION_FAIL`
+* `CALIBRATION_CANCELLED`
+* `CALIBRATION_END`  
+
+The standard calibration process is the following:
+`CALIBRATION_START` -> `CALIBRATION_LEFT_DONE` / `CALIBRATION_RIGHT_DONE` -> `CALIBRATION_END`  
+`CALIBRATION_END` will be fired when both `CALIBRATION_LEFT_DONE` and `CALIBRATION_RIGHT_DONE` are completed. The order does not matter.
 
 #### Android
 Implement `MixFaderCalibrationListener ` :
