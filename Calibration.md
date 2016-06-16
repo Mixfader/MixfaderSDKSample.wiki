@@ -93,7 +93,7 @@ And don't forget to register/unregister it !
 ```
 
 #### iOS
-Implement `MixFaderCalibrationListener ` :
+Implement `MXFCalibrationObserver` :
 
 ```objc
 @protocol MXFCalibrationObserver <NSObject>
