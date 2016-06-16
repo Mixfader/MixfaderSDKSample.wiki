@@ -1,84 +1,69 @@
 # Calibration
 
-## The feature
 You can use the following material to manage the calibration of MixFader.
 
-## Start a calibration process with MixFader
-###Android
+### Start a calibration process with MixFader
+* **Android**
 ```java
     mixFaderInterface.startCalibration();
 ```
-###iOS
+* **iOS**
 ```objc
    [mixFaderInterface startNewCalibrationWithCompletion:^(BOOL succes, uint16_t cutMin, uint16_t cutMax, uint16_t calMin, uint16_t calMax, NSError * _Nullable error) {
 
    }];
 ```
 
-## Cancel a calibration process
-###Android
+### Cancel a calibration process
+* **Android**
 ```java
     mixFaderInterface.cancelCalibration();
 ```
-###iOS
+* **iOS**
 ```objc
    [mixFaderInterface cancelCalibration];
 ```
 
-## Reset the calibration parameters to factory ones
-###Android
+### Reset the calibration parameters to factory ones
+* **Android**
 ```java
     mixFaderInterface.resetCalibration();
 ```
-###iOS
+* **iOS**
 ```objc
    [mixFaderInterface resetCalibration];
 ```
-## Get the current calibration state
-###Android
+### Get the current calibration state
+* **Android**
 ```java
     final boolean calibrating = mixFaderInterface.isCalibrating();
 ```
-###iOS
+* **iOS**
 ```objc
    BOOL calibrating = mixFaderInterface.calibrating;
 ```
 
-## Retrieve the calibration metrics
-###Android
+### Retrieve the calibration metrics
+* **Android**
 ```java
     final int cutMin = mixFaderInterface.getCutMin();
     final int cutMax = mixFaderInterface.getCutMax();
     final int calibrationMin = mixFaderInterface.getCalibrationMin();
     final int calibrationMax = mixFaderInterface.getCalibrationMax();
 ```
-###iOS
+* **iOS**
 ```objc
     int cutMin = mixFaderInterface.cutMin;
     int cutMax = mixFaderInterface.cutMax;
     int calibrationMin = mixFaderInterface.calibrationMin;
     int calibrationMax = mixFaderInterface.calibrationMax;
 ```
+***
+### Listen for calibration events
+You can register / unregister for the several calibration events.
 
-## Listen for calibration events
-The calibration module conform to the Listener/Observer architecture of the SDK. You can register / unregister for the calibration event with the following :
-###Android
-```java
-    //register
-    mixFaderInterface.registerCalibrationListener(mixfaderCalibrationListener);
-    //unregister
-    mixFaderInterface.unregisterCalibrationListener(mixfaderCalibrationListener);
-```
-###iOS
-```objc
-   //register
-   [mixFaderInterface addCalibrationObserver:mixfaderCalibrationObserver];
-   //unregister
-   [mixFaderInterface removeCalibrationObserver:mixfaderCalibrationObserver];
-```
-
-Implementation :
-###Android
+#### Android
+Implement `MixFaderCalibrationListener ` :
 ```java
 private MixFaderCalibrationListener mixfaderCalibrationListener = new MixFaderCalibrationListener() {
     @Override
@@ -87,10 +72,27 @@ private MixFaderCalibrationListener mixfaderCalibrationListener = new MixFaderCa
     }
 };
 ```
-###iOS
+And don't forget to register/unregister it !
+```java
+    //register
+    mixFaderInterface.registerCalibrationListener(mixfaderCalibrationListener);
+    //unregister
+    mixFaderInterface.unregisterCalibrationListener(mixfaderCalibrationListener);
+```
+
+#### iOS
+Implement `MixFaderCalibrationListener ` :
+
 ```objc
 @protocol MXFCalibrationObserver <NSObject>
    @optional
    - (void)mixfader:(nonnull MXFMixfaderInterface *)mixfader didChangeCalibrationState:(MXFCalibrationStateType)state;
 @end
+```
+And don't forget to register/unregister it !
+```objc
+   //register
+   [mixFaderInterface addCalibrationObserver:mixfaderCalibrationObserver];
+   //unregister
+   [mixFaderInterface removeCalibrationObserver:mixfaderCalibrationObserver];
 ```
