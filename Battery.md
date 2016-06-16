@@ -64,7 +64,7 @@ And don't forget to register/unregister it !
 ```
 
 #### iOS
-Implement `MXFBatteryObserver ` :
+Implement `MXFBatteryObserver` :
 ```objc
 @protocol MXFBatteryObserver <NSObject>
    @optional
