@@ -2,7 +2,7 @@
 
 You can use the following material to retrieve some general data from MixFader.
 
-### Retrieve the current statistics values
+### Retrieve the current information values
 * **Android**
 ```java
     final String serialNumber = mixFaderInterface.getSerialNumber();
