@@ -1,91 +1,75 @@
 # Connection
 
-## The feature
 You can use the following material to manage your connection with MixFader.
 Please keep in mind that this is mandatory to be able to interact with plenty of MixFader features.
 
-## Connect your device to MixFader
-###Android
+### Connect your device to MixFader
+* **Android**
 ```java
     mixFaderInterface.connect();
 ```
-###iOS
+* **iOS**
 ```objc
    typedef NS_ENUM(NSUInteger, MXFConnectEvent) {
-	CONNECT_START,
-	CONNECT_SUCCESS,
-	CONNECT_FAIL,
-	DISCONNECT_START,
-	DISCONNECT_END,
+	     CONNECT_START,
+	     CONNECT_SUCCESS,
+	     CONNECT_FAIL,
+	     DISCONNECT_START,
+	     DISCONNECT_END,
    };
 
-   [mixfaderInterface connectconnectWithCompletion:^(MXFConnectEvent event, NSError * _Nullable error) {
+   [mixfaderInterface connectWithCompletion:^(MXFConnectEvent event, NSError * _Nullable error) {
    
    }];
 ```
 
-## Close the connection
-###Android
+### Close the connection
+* **Android**
 ```java
     mixFaderInterface.disconnect();
 ```
-###iOS
+* **iOS**
 ```objc
    [mixfaderInterface disconnectWithCompletion:^(MXFConnectEvent event, NSError * _Nullable error) {
 
    }];
 ```
 
-## Check whether the device is connected to MixFader
-###Android
+### Check whether the device is connected to MixFader
+* **Android**
 ```java
     final boolean connected = mixFaderInterface.isConnected();
 ```
-###iOS
+* **iOS**
 ```objc
    BOOL connected = mixfaderInterface.connected;
 ```
 
-## Check whether the device is already involved in a connection process with MixFader    
-###Android
+### Check whether the device is already involved in a connection process with MixFader    
+* **Android**
 ```java
     final boolean connecting = mixFaderInterface.isConnecting();
 ```
-###iOS
+* **iOS**
 ```objc
    BOOL connecting = mixfaderInterface.connecting;
 ```
 
-## Check if MixFader is still nearby
-###Android
+### Check if MixFader is still nearby
+* **Android**
 ```java
     final boolean available = mixFaderInterface.isAvailable();
 ```
-###iOS
+* **iOS**
 ```objc
    BOOL available = mixfaderInterface.available;
 ```
-
+***
 ## Listen for connection events
-The connection module conform to the Listener/Observer architecture of the SDK. You can register / unregister for the rssi connection with the following :
-###Android
-```java
-    //register
-    mixFaderInterface.registerConnectionListener(mixfaderConnectionListener);
-    //unregister
-    mixFaderInterface.unregisterConnectionListener(mixfaderConnectionListener);
-```
-###iOS
-```objc
-    //register
-    [mixFaderInterface addConnectionObserver:mixfaderConnectionObserver];
-    //unregister
-    [mixFaderInterface removeConnectionObserver:mixfaderConnectionObserver];
-```
+You can register / unregister for connection events.
 
-
-Implementation :
-###Android
+#### Android
+Implement `MixFaderConnectionListener` :
 ```java
 private MixFaderConnectionListener mixfaderConnectionListener = new MixFaderConnectionListener() {
     @Override
@@ -109,7 +93,16 @@ private MixFaderConnectionListener mixfaderConnectionListener = new MixFaderConn
     }
 };
 ```
-###iOS
+And don't forget to register/unregister it !
+```java
+    //register
+    mixFaderInterface.registerConnectionListener(mixfaderConnectionListener);
+    //unregister
+    mixFaderInterface.unregisterConnectionListener(mixfaderConnectionListener);
+```
+
+#### iOS
+Implement `MXFConnectObserver` :
 ```objc
 @protocol MXFConnectObserver <NSObject>
 @optional
@@ -124,4 +117,11 @@ private MixFaderConnectionListener mixfaderConnectionListener = new MixFaderConn
 - (void)mixfader:(nonnull MXFMixfaderInterface *)mixfader didChangeAvailability:(BOOL)available;
 
 @end
+```
+And don't forget to register/unregister it !
+```objc
+    //register
+    [mixFaderInterface addConnectionObserver:mixfaderConnectionObserver];
+    //unregister
+    [mixFaderInterface removeConnectionObserver:mixfaderConnectionObserver];
 ```
