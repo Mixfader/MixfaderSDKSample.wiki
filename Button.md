@@ -36,7 +36,7 @@ And don't forget to register/unregister it !
 ```
 
 #### iOS
-Implement `MixFaderButtonListener ` :
+Implement `MXFButtonObserver` :
 ```objc
 @protocol MXFButtonObserver <NSObject>
    @optional
