@@ -1,40 +1,24 @@
 # Button
 
-## The feature
 You can use the following material to manage the two states button of Mixfader
 > ⚠️ Note : <br\>
 Long press on button will disconnect you from the Mixfader, or turn it off. 
 
-## Retrieve the current button state
-###Android
+### Retrieve the current button state
+* **Android**
 ```java
     final boolean buttonPushed = mixFaderInterface.isButtonPushed();
 ```
-###iOS
+* **iOS**
 ```objc
    BOOL buttonPushed = mixfaderInterface.buttonPushed;
 ```
-
+***
 ## Listen for button events
-The button module conform to the Listener/Observer architecture of the SDK. You can register / unregister for the button event with the following :
+You can register / unregister for the battery event:
 
-###Android
-```java
-    //register
-    mixFaderInterface.registerButtonListener(mixfaderButtonListener);
-    //unregister
-    mixFaderInterface.unregisterButtonListener(mixfaderButtonListener);
-```
-###iOS
-```java
-    //register
-    [mixFaderInterface addButtonObserver:mixfaderButtonListener];
-    //unregister
-    [mixFaderInterface removeButtonObserver:mixfaderButtonListener];
-```
-
-Implementation :
-###Android
+#### Android
+Implement `MixFaderButtonListener ` :
 ```java
 private MixFaderButtonListener mixfaderButtonListener = new MixFaderButtonListener() {
     @Override
@@ -43,10 +27,26 @@ private MixFaderButtonListener mixfaderButtonListener = new MixFaderButtonListen
     }
 };
 ```
-###iOS
+And don't forget to register/unregister it !
+```java
+    //register
+    mixFaderInterface.registerButtonListener(mixfaderButtonListener);
+    //unregister
+    mixFaderInterface.unregisterButtonListener(mixfaderButtonListener);
+```
+
+#### iOS
+Implement `MixFaderButtonListener ` :
 ```objc
 @protocol MXFButtonObserver <NSObject>
    @optional
    - (void)mixfader:(nonnull MXFMixfaderInterface *)mixfader didChangeButtonState:(BOOL)buttonPush;
 @end
+```
+And don't forget to register/unregister it !
+```java
+    //register
+    [mixFaderInterface addButtonObserver:mixfaderButtonListener];
+    //unregister
+    [mixFaderInterface removeButtonObserver:mixfaderButtonListener];
 ```
