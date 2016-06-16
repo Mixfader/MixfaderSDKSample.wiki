@@ -1,28 +1,24 @@
 # Name
 
-## The feature
 You can use the following material to manage the name of MixFader
 
-## Rename MixFader
-
-###Android
+### Rename MixFader
+* **Android**
 ```java
     mixFaderInterface.rename("My MixFader");
 ```
-###iOS
+* **iOS**
 ```objc
    [self.interface rename:@"My Mixfader" completion:^(BOOL success, NSError * _Nullable error, NSString * _Nullable name) {
      //check for error 
    }];
 ```
 
-## Check if a name complies with MixFader constraints
+### Check if a name complies with MixFader constraints
 
-The constraints are:
-* name to short < 3 chars
-* name to long > 17 chars
+MixFader's name can't be less than 3 chars and more than 17 chars.
 
-###Android
+* **Android**
 ```java
     final int error = mixFaderInterface.validateName(name);
     if (error != MixFaderInterface.NAME_VALID) {
@@ -32,7 +28,7 @@ The constraints are:
     }
 ```
 
-###iOS
+* **iOS**
 ```objc
     NSError *error; 
     if(![mixfaderInterface validateName:@"My Mixfader" error:&error])
@@ -42,37 +38,21 @@ The constraints are:
     }
 ```
 
-## Retrieve the current MixFader name
-###Android
+### Retrieve the current MixFader name
+* **Android**
 ```java
     final String name = mixFaderInterface.getName();
 ```
-###iOS
+* **iOS**
 ```objc
    NSString *name = mixfaderInterface.name;
 ```
-<br\>
+***
 ## Listen for name events
-The statistics module conform to the Listener/Observer architecture of the SDK. You can register / unregister for the Stats event with the following :
-###Android
-```java
-    //register
-    mixFaderInterface.registerNameListener(mixfaderNameListener);
-    //unregister
-    mixFaderInterface.unregisterNameListener(mixfaderNameListener);
-```
+You can register / unregister for the name event.
 
-###iOS
-```objc
-   // register
-    [mixFaderInterface addRenameObserver:aMixfaderRenameObserver];
-    // unregister
-    [mixFaderInterface removeRenameObserver:aMixfaderRenameObserver];
-```
-
-
-Implementation :
-###Android
+#### Android
+Implement `MixFaderNameListener` :
 ```java
 private MixFaderNameListener mixfaderNameListener = new MixFaderNameListener() {
     @Override
@@ -81,10 +61,26 @@ private MixFaderNameListener mixfaderNameListener = new MixFaderNameListener() {
     }
 };
 ```
-###iOS
+And don't forget to register/unregister it !
+```java
+    //register
+    mixFaderInterface.registerNameListener(mixfaderNameListener);
+    //unregister
+    mixFaderInterface.unregisterNameListener(mixfaderNameListener);
+```
+
+#### iOS
+Implement `MXFRenameObserver` :
 ```objc
 @protocol MXFRenameObserver <NSObject>
 @optional
 - (void)mixfader:(nonnull MXFMixfaderInterface*)mixfader didChangeName:(nonnull NSString *)name;
 @end
+```
+And don't forget to register/unregister it !
+```objc
+   // register
+    [mixFaderInterface addRenameObserver:aMixfaderRenameObserver];
+    // unregister
+    [mixFaderInterface removeRenameObserver:aMixfaderRenameObserver];
 ```
